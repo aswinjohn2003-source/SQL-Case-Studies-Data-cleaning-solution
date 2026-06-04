@@ -1,0 +1,1 @@
+Portfolio of 10 real-world SQL case studies solving business & data cleaning problems. Includes query scripts for calculating product pricing, user engagement, and ride cancellation KPIs. Demonstrates data manipulation skills using complex joins, aggregates, and text cleaning (standardizing formats, deleting duplicate records).
